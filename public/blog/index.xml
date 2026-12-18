@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Blogs on Esteban Pangelinan - Cybersecurity</title>
+    <link>http://localhost:1313/blog/</link>
+    <description>Recent content in Blogs on Esteban Pangelinan - Cybersecurity</description>
+    <generator>Hugo</generator>
+    <language>en-us</language>
+    <lastBuildDate>Thu, 17 Dec 2026 06:17:36 +0000</lastBuildDate>
+    <atom:link href="http://localhost:1313/blog/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Filling in the Gaps: Obtaining my OSCP&#43;</title>
+      <link>http://localhost:1313/blog/filling_in_the_gaps/</link>
+      <pubDate>Thu, 17 Dec 2026 06:17:36 +0000</pubDate>
+      <guid>http://localhost:1313/blog/filling_in_the_gaps/</guid>
+      <description>Why I&amp;rsquo;ve been gone for a few months.</description>
+    </item>
+  </channel>
+</rss>

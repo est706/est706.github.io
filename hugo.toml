@@ -5,6 +5,11 @@ theme = "enervoid"
 
 [menus]
   [[menus.main]]
+    name = '/blog'
+    pageRef = '/blog'
+    weight = 10
+
+  [[menus.main]]
     name = '/writeups'
     pageRef = '/writeups'
     weight = 10
